@@ -15,7 +15,11 @@ A dark, glassy screen-time dashboard for Android, built with **Kotlin** and **Je
 
 ## Screenshots
 
-The dashboard shows today's total, the live clock, the weekly chart and the top apps, over a mountain-sunset wallpaper.
+![Dashboard — weekly calendar](screenshot.jpg)
+
+![View all — full app list](screenshot-view-all.jpg)
+
+Weekly calendar dashboard and the full per-day app list, with real usage data from the phone.
 
 ## Build
 
